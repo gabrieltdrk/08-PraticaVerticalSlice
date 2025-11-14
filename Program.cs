@@ -12,6 +12,8 @@ using AprendizadoVerticalSlice.Funcionalidades.Produtos.ExcluirProduto;
 // Importações para os Handlers de Categorias
 using AprendizadoVerticalSlice.Funcionalidades.Categorias.ObterTodasCategorias;
 using AprendizadoVerticalSlice.Funcionalidades.Categorias.CriarCategoria;
+using AprendizadoVerticalSlice.Funcionalidades.Categorias.ObterCategoriaPorId;
+
 
 var builder = WebApplication.CreateBuilder(args);
 
