@@ -22,11 +22,11 @@ public record CriarCategoriaResposta(
 /// <summary>
 /// Handler responsável por criar uma nova categoria
 /// </summary>
-public class CriarCategoriaHandler
+public class CategoriaPorIdHandler
 {
     private readonly BancoDeDados _bancoDeDados;
 
-    public CriarCategoriaHandler(BancoDeDados bancoDeDados)
+    public CategoriaPorIdHandler(BancoDeDados bancoDeDados)
     {
         _bancoDeDados = bancoDeDados;
     }

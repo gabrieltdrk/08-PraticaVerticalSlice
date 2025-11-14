@@ -5,13 +5,13 @@ namespace AprendizadoVerticalSlice.Funcionalidades.Categorias.CriarCategoria;
 /// <summary>
 /// Endpoint para criar uma nova categoria
 /// </summary>
-public static class CriarCategoriaEndpoint
+public static class CategoriaPorIdEndpoint
 {
     public static IEndpointRouteBuilder MapCriarCategoria(this IEndpointRouteBuilder endpoints)
     {
         endpoints.MapPost("/api/categorias", async (
             [FromBody] CriarCategoriaRequisicao requisicao,
-            [FromServices] CriarCategoriaHandler handler) =>
+            [FromServices] CategoriaPorIdHandler handler) =>
         {
             var (sucesso, erro, categoria) = await handler.Executar(requisicao);
 

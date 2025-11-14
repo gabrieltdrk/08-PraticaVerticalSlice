@@ -35,10 +35,12 @@ builder.Services.AddScoped<ObterProdutoPorIdHandler>();
 builder.Services.AddScoped<CriarProdutoHandler>();
 builder.Services.AddScoped<AtualizarProdutoHandler>();
 builder.Services.AddScoped<ExcluirProdutoHandler>();
+builder.Services.AddScoped<ObterCategoriaPorIdHandler>();
+
 
 // Registro dos Handlers de Categorias
 builder.Services.AddScoped<ObterTodasCategoriasHandler>();
-builder.Services.AddScoped<CriarCategoriaHandler>();
+builder.Services.AddScoped<CategoriaPorIdHandler>();
 
 var app = builder.Build();
 
@@ -65,6 +67,7 @@ app.MapObterProdutoPorId();
 app.MapCriarProduto();
 app.MapAtualizarProduto();
 app.MapExcluirProduto();
+app.MapObterCategoriaPorId();
 
 // Mapeamento dos endpoints de Categorias
 app.MapObterTodasCategorias();
